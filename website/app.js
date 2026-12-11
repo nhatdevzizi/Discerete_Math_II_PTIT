@@ -13,6 +13,24 @@ const book = [
   '4-EulerHamilton.pdf',
   '5-Cây và cây khung.pdf',
 ];
+const references = [
+  'Giáo trình phần 1, trang PDF 7–30',
+  'Giáo trình phần 1, trang PDF 31–60',
+  'Giáo trình phần 2, trang PDF 2–20 · 4-EulerHamilton.pdf',
+  'Giáo trình phần 2, trang PDF 21–40 · 5-Cây và cây khung.pdf',
+  'Giáo trình phần 2, trang PDF 41–54',
+  'Bộ câu hỏi trắc nghiệm số 06',
+];
+const exerciseTypes = [
+  ['Dijkstra', /dijkstra/i], ['Bellman–Ford', /bellman/i], ['Floyd', /floyd/i],
+  ['BFS', /\bBFS\b/i], ['DFS', /\bDFS\b/i], ['Kruskal', /kruskal/i], ['Prim', /\bprim\b/i],
+  ['Đỉnh trụ và cầu', /đỉnh trụ|\bcầu\b/i], ['Hamilton', /hamilton/i], ['Euler', /euler/i],
+  ['Lát cắt', /lát cắt/i], ['Luồng', /luồng/i],
+  ['Ma trận liên thuộc', /liên thuộc/i], ['Danh sách cạnh', /biểu diễn.*danh sách cạnh/i],
+  ['Danh sách kề', /biểu diễn.*danh sách kề/i], ['Liên thông', /liên thông/i],
+];
+const exerciseType = question => exerciseTypes.find(([, pattern]) =>
+  pattern.test(question.lines.at(-1)))?.[0] ?? chapter(question.chapter);
 const graph = '<svg viewBox="0 0 310 235" aria-hidden="true"><g fill="none" stroke="#6a9c87" stroke-width="2"><path d="M26 116 107 36 198 69 276 118 198 190 107 204 26 116 198 69 107 204 276 118M107 36 107 204M198 69 198 190"/></g><g fill="#d8f3ae"><circle cx="26" cy="116" r="8"/><circle cx="107" cy="36" r="8"/><circle cx="198" cy="69" r="8"/><circle cx="276" cy="118" r="8"/><circle cx="198" cy="190" r="8"/><circle cx="107" cy="204" r="8"/></g></svg>';
 const starter = '#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    return 0;\n}\n';
 const drafts = {};
@@ -55,20 +73,30 @@ function guidance(question) {
   return 'Mỗi phần tử khác 0 của ma trận kề cho biết có cạnh hoặc cung. Với đồ thị vô hướng, mỗi cạnh xuất hiện hai lần trong ma trận đối xứng. Trong ma trận liên thuộc, mỗi cột biểu diễn một cạnh.';
 }
 
-function list(kind, filter = '') {
+function list(kind, filter = '', type = '') {
   const coding = kind === 'code';
   const entries = coding ? problems : questions;
   const pageTitle = coding ? 'Luyện C++17' : 'Luyện trắc nghiệm';
   const selected = Number(filter) || 0;
-  const shown = entries.filter(item => !selected || selected === item.chapter);
+  const matchingChapter = entries.filter(item => !selected || selected === item.chapter);
+  const types = coding ? [] : [...new Set(matchingChapter.map(exerciseType))].sort((a, b) => a.localeCompare(b, 'vi'));
+  const shown = matchingChapter.filter(item => coding || !type || exerciseType(item) === type);
   main.innerHTML = `<h1>${pageTitle}</h1><div class="field"><label for="chapter">Chủ đề</label>
     <select id="chapter"><option value="">Tất cả chủ đề</option>${titles.map((title, index) =>
       `<option value="${index + 1}" ${selected === index + 1 ? 'selected' : ''}>${title}</option>`).join('')}</select></div>
+    ${coding ? '' : `<div class="field"><label for="type">Dạng bài</label><select id="type">
+    <option value="">Tất cả dạng bài</option>${types.map(value =>
+      `<option ${value === type ? 'selected' : ''}>${escape(value)}</option>`).join('')}</select></div>`}
+    ${references[selected - 1] ? `<p class="muted">${references[selected - 1]}</p>` : ''}
     <p class="muted">${shown.length} ${coding ? 'bài lập trình' : 'câu hỏi'}</p>
-    ${shown.map(item => `<a class="row" href="#${kind}/${item.id}"><strong>${item.id} · ${coding ? item.title : chapter(item.chapter)}</strong>
+    ${shown.map(item => `<a class="row" href="#${kind}/${item.id}"><strong>${item.id} · ${coding ? item.title : exerciseType(item)}</strong>
       <span aria-hidden="true">→</span></a>`).join('') || '<p>Chủ đề này chưa có bài lập trình.</p>'}`;
-  main.querySelector('select').onchange = event => {
+  main.querySelector('#chapter').onchange = event => {
     location.hash = kind + (event.target.value ? '/chuong-' + event.target.value : '');
+  };
+  const typeSelect = main.querySelector('#type');
+  if (typeSelect) typeSelect.onchange = event => {
+    location.hash = `quiz/${selected ? 'chuong-' + selected : ''}/${encodeURIComponent(event.target.value)}`;
   };
 }
 
@@ -87,7 +115,7 @@ function quizReview(question, selected = []) {
     ${question.answers.map(answerName).join(', ')}</strong></p>
     ${question.answers.map(index => `<p>${escape(question.options[index])}</p>`).join('')}
     <p><strong>Cách làm.</strong> ${guidance(question)}</p>
-    <small>Nguồn · ${escape(question.source)}</small>`;
+    <small>Nguồn câu hỏi · ${escape(question.source)}<br>Đọc thêm · ${references[question.chapter - 1]}</small>`;
 }
 
 function practiceQuiz(question) {
@@ -289,7 +317,7 @@ function home() {
 
 function route() {
   clearInterval(timer);
-  const [page, id] = location.hash.slice(1).split('/');
+  const [page, id, encodedType] = location.hash.slice(1).split('/');
   const filter = id?.startsWith('chuong-') ? id.slice(7) : '';
   for (const link of document.querySelectorAll('nav a')) {
     if (link.hash === '#' + page) link.setAttribute('aria-current', 'page');
@@ -298,7 +326,11 @@ function route() {
   if (page === 'quiz') {
     const question = questions.find(item => item.id === id);
     if (question) practiceQuiz(question);
-    else list('quiz', filter);
+    else {
+      let type = '';
+      try { type = decodeURIComponent(encodedType ?? ''); } catch { /* Invalid URL filter. */ }
+      list('quiz', filter, type);
+    }
   } else if (page === 'code') {
     const problem = problems.find(item => item.id === id);
     if (problem) {

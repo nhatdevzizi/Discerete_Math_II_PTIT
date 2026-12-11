@@ -5,12 +5,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    1    0    1    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    1    1",
-        "0    1    1    1    0    1",
-        "1    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 1 | 0 | 1 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 1 | 1",
+        "0 | 1 | 1 | 1 | 0 | 1",
+        "1 | 0 | 0 | 1 | 1 | 0",
         "Biểu diễn G dưới dạng danh sách cạnh gồm các cạnh theo thứ tự từ điển là:"
       ],
       "options": [
@@ -31,12 +31,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    1    0    1    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    1    1",
-        "0    1    1    1    0    1",
-        "1    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 1 | 0 | 1 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 1 | 1",
+        "0 | 1 | 1 | 1 | 0 | 1",
+        "1 | 0 | 0 | 1 | 1 | 0",
         "Nếu M là ma trận liên thuộc với các cạnh được xét theo thứ tự từ điển của G thì:"
       ],
       "options": [
@@ -57,12 +57,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đa đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    2",
-        "1    0    1    0    3    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    2    1",
-        "0    3    1    2    0    1",
-        "2    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 2",
+        "1 | 0 | 1 | 0 | 3 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 2 | 1",
+        "0 | 3 | 1 | 2 | 0 | 1",
+        "2 | 0 | 0 | 1 | 1 | 0",
         "Chọn phương án đúng khi nói về bậc các đỉnh của G:"
       ],
       "options": [
@@ -83,12 +83,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đa đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    2",
-        "1    0    1    0    3    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    2    1",
-        "0    3    1    2    0    1",
-        "2    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 2",
+        "1 | 0 | 1 | 0 | 3 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 2 | 1",
+        "0 | 3 | 1 | 2 | 0 | 1",
+        "2 | 0 | 0 | 1 | 1 | 0",
         "Biểu diễn G dưới dạng danh sách cạnh gồm các cạnh theo thứ tự từ điển là:"
       ],
       "options": [
@@ -109,12 +109,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đa đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    2",
-        "1    0    1    0    3    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    2    1",
-        "0    3    1    2    0    1",
-        "2    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 2",
+        "1 | 0 | 1 | 0 | 3 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 2 | 1",
+        "0 | 3 | 1 | 2 | 0 | 1",
+        "2 | 0 | 0 | 1 | 1 | 0",
         "Chọn phương án đúng nhất khi nói về danh sách kề của G:"
       ],
       "options": [
@@ -135,11 +135,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    6",
-        "2    6    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 6",
+        "2 | 6 | 4 | 5",
         "Chọn phương án đúng khi nói về bậc các đỉnh của G:"
       ],
       "options": [
@@ -160,11 +160,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    6",
-        "2    6    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 6",
+        "2 | 6 | 4 | 5",
         "Nếu biểu diễn G dưới dạng ma trận kề A thì:"
       ],
       "options": [
@@ -185,11 +185,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    6",
-        "2    6    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 6",
+        "2 | 6 | 4 | 5",
         "Chọn phương án đúng nhất khi nói về danh sách kề của G:"
       ],
       "options": [
@@ -210,12 +210,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đa đồ thị vô hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    5",
-        "2    6    3    6",
-        "2    6    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 5",
+        "2 | 6 | 3 | 6",
+        "2 | 6 | 4 | 5",
         "Chọn phương án đúng khi nói về bậc các đỉnh của G:"
       ],
       "options": [
@@ -236,12 +236,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đa đồ thị vô hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    5",
-        "2    6    3    6",
-        "2    6    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 5",
+        "2 | 6 | 3 | 6",
+        "2 | 6 | 4 | 5",
         "Nếu biểu diễn G dưới dạng ma trận kề A thì:"
       ],
       "options": [
@@ -262,8 +262,8 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5, 6}, Ke(2) = {5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {5}    Ke(6) = {1, 3, 5}",
+        "Ke(1) = {3, 5, 6}, Ke(2) = {5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {5} | Ke(6) = {1, 3, 5}",
         "Biểu diễn G dưới dạng danh sách cạnh gồm các cạnh theo thứ tự từ điển là:"
       ],
       "options": [
@@ -284,8 +284,8 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5, 6}, Ke(2) = {5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {5}    Ke(6) = {1, 3, 5}",
+        "Ke(1) = {3, 5, 6}, Ke(2) = {5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {5} | Ke(6) = {1, 3, 5}",
         "Nếu M là ma trận liên thuộc với các cạnh được xét theo thứ tự từ điển của G thì:"
       ],
       "options": [
@@ -306,12 +306,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "0    0    1    0    1    0",
-        "1    0    0    0    1    0",
-        "1    0    0    0    0    1",
-        "0    0    0    1    0    0",
-        "1    0    0    0    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
         "Chọn phương án đúng khi nói về bán bậc các đỉnh của G:"
       ],
       "options": [
@@ -332,12 +332,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "0    0    1    0    1    0",
-        "1    0    0    0    1    0",
-        "1    0    0    0    0    1",
-        "0    0    0    1    0    0",
-        "1    0    0    0    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
         "Nếu M là ma trận liên thuộc với các cạnh được xét theo thứ tự từ điển của G thì:"
       ],
       "options": [
@@ -358,12 +358,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    4    2",
-        "1    5    4    5",
-        "2    6    5    1",
-        "3    4    5    6",
-        "3    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 4 | 2",
+        "1 | 5 | 4 | 5",
+        "2 | 6 | 5 | 1",
+        "3 | 4 | 5 | 6",
+        "3 | 5 | 6 | 3",
         "Chọn phương án đúng khi nói về bán bậc các đỉnh của G:"
       ],
       "options": [
@@ -384,8 +384,8 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2}",
-        "Ke(3) = {6}, Ke(4) = {1, 5}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2}",
+        "Ke(3) = {6}, Ke(4) = {1, 5} | Ke(6) = {4}",
         "Chọn phương án đúng khi nói về bán bậc các đỉnh của G:"
       ],
       "options": [
@@ -406,8 +406,8 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2}",
-        "Ke(3) = {6}, Ke(4) = {1, 5}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2}",
+        "Ke(3) = {6}, Ke(4) = {1, 5} | Ke(6) = {4}",
         "Nếu M là ma trận liên thuộc với các cạnh được xét theo thứ tự từ điển của G thì:"
       ],
       "options": [
@@ -428,12 +428,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G dưới dạng ma trận trọng số:",
-        "0    2    3    ∞    ∞    6",
-        "2    0    ∞    ∞    ∞    7",
-        "3    ∞    0    ∞    5    4",
-        "∞    ∞    ∞    0    2    1",
-        "∞    ∞    5    2    0    ∞",
-        "6    7    4    1    ∞    0",
+        "0 | 2 | 3 | ∞ | ∞ | 6",
+        "2 | 0 | ∞ | ∞ | ∞ | 7",
+        "3 | ∞ | 0 | ∞ | 5 | 4",
+        "∞ | ∞ | ∞ | 0 | 2 | 1",
+        "∞ | ∞ | 5 | 2 | 0 | ∞",
+        "6 | 7 | 4 | 1 | ∞ | 0",
         "Nếu biểu diễn G dưới dạng danh sách cạnh với trọng số thì:"
       ],
       "options": [
@@ -454,11 +454,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    3    4    7",
-        "1    6    2    3    5    4",
-        "2    3    6    3    6    5",
-        "2    4    8    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 3 | 4 | 7",
+        "1 | 6 | 2 | 3 | 5 | 4",
+        "2 | 3 | 6 | 3 | 6 | 5",
+        "2 | 4 | 8 | 5 | 6 | 3",
         "Chọn phương án đúng khi nói về bậc các đỉnh của G:"
       ],
       "options": [
@@ -479,11 +479,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    3    4    7",
-        "1    6    2    3    5    4",
-        "2    3    6    3    6    5",
-        "2    4    8    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 3 | 4 | 7",
+        "1 | 6 | 2 | 3 | 5 | 4",
+        "2 | 3 | 6 | 3 | 6 | 5",
+        "2 | 4 | 8 | 5 | 6 | 3",
         "Chọn phương án đúng nhất khi về dạng ma trận trọng số A của G:"
       ],
       "options": [
@@ -504,12 +504,12 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G dưới dạng ma trận trọng số:",
-        "0    2    3    ∞    ∞    ∞",
-        "∞    0    5    ∞    ∞    ∞",
-        "∞    ∞    0    ∞    ∞    4",
-        "∞    ∞    ∞    0    2    ∞",
-        "1    ∞    6    ∞    0    ∞",
-        "∞    7    ∞    1    8    0",
+        "0 | 2 | 3 | ∞ | ∞ | ∞",
+        "∞ | 0 | 5 | ∞ | ∞ | ∞",
+        "∞ | ∞ | 0 | ∞ | ∞ | 4",
+        "∞ | ∞ | ∞ | 0 | 2 | ∞",
+        "1 | ∞ | 6 | ∞ | 0 | ∞",
+        "∞ | 7 | ∞ | 1 | 8 | 0",
         "Chọn phương án đúng khi nói về bán bậc các đỉnh của G:"
       ],
       "options": [
@@ -530,11 +530,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    3    6    5",
-        "2    4    1    4    1    3",
-        "3    2    6    5    3    4",
-        "3    4    7    6    1    2",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 3 | 6 | 5",
+        "2 | 4 | 1 | 4 | 1 | 3",
+        "3 | 2 | 6 | 5 | 3 | 4",
+        "3 | 4 | 7 | 6 | 1 | 2",
         "Chọn phương án đúng khi nói về bán bậc các đỉnh của G:"
       ],
       "options": [
@@ -555,11 +555,11 @@ export default {
       "chapter": 1,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    3    6    5",
-        "2    4    1    4    1    3",
-        "3    2    6    5    3    4",
-        "3    4    7    6    1    2",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 3 | 6 | 5",
+        "2 | 4 | 1 | 4 | 1 | 3",
+        "3 | 2 | 6 | 5 | 3 | 4",
+        "3 | 4 | 7 | 6 | 1 | 2",
         "Chọn phương án đúng nhất khi về dạng ma trận trọng số A của G:"
       ],
       "options": [
@@ -580,12 +580,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    0    0    0    1",
-        "0    0    0    1    1    0",
-        "0    0    1    0    1    0",
-        "0    0    1    1    0    0",
-        "1    1    0    0    0    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 1 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "0 | 0 | 1 | 1 | 0 | 0",
+        "1 | 1 | 0 | 0 | 0 | 0",
         "Sử dụng DFS, thứ tự duyệt các đỉnh của G là:"
       ],
       "options": [
@@ -606,10 +606,10 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    6    3    6",
-        "2    5    4    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 6 | 3 | 6",
+        "2 | 5 | 4 | 6",
         "Sử dụng BFS, thứ tự duyệt các đỉnh của G là:"
       ],
       "options": [
@@ -630,8 +630,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5, 6}, Ke(2) = {5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {5}    Ke(6) = {1, 3, 5}",
+        "Ke(1) = {3, 5, 6}, Ke(2) = {5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {5} | Ke(6) = {1, 3, 5}",
         "Sử dụng DFS, thứ tự duyệt các đỉnh của G là:"
       ],
       "options": [
@@ -652,12 +652,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    0    0    1    0    0",
-        "0    0    1    0    1    0",
-        "0    0    0    0    1    0",
-        "1    0    0    0    0    0",
-        "0    0    0    0    0    1",
-        "0    1    0    0    0    0",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 0 | 0",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "0 | 1 | 0 | 0 | 0 | 0",
         "Sử dụng BFS, thứ tự duyệt các đỉnh của G là::"
       ],
       "options": [
@@ -678,12 +678,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    4    2",
-        "1    5    4    5",
-        "2    6    5    1",
-        "3    4    5    6",
-        "3    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 4 | 2",
+        "1 | 5 | 4 | 5",
+        "2 | 6 | 5 | 1",
+        "3 | 4 | 5 | 6",
+        "3 | 5 | 6 | 3",
         "Sử dụng DFS, thứ tự duyệt các đỉnh của G là:"
       ],
       "options": [
@@ -704,8 +704,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2}",
-        "Ke(3) = {6}, Ke(4) = {1, 5}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2}",
+        "Ke(3) = {6}, Ke(4) = {1, 5} | Ke(6) = {4}",
         "Sử dụng BFS, thứ tự duyệt các đỉnh của G là:"
       ],
       "options": [
@@ -726,12 +726,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    1    0    1    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    1    1",
-        "0    1    1    1    0    1",
-        "1    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 1 | 0 | 1 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 1 | 1",
+        "0 | 1 | 1 | 1 | 0 | 1",
+        "1 | 0 | 0 | 1 | 1 | 0",
         "Sử dụng thuật toán DFS, đường đi từ đỉnh 1 đến đỉnh 4 là:"
       ],
       "options": [
@@ -752,11 +752,11 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    4",
-        "1    5    3    5",
-        "2    4    3    6",
-        "2    5    4    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 4",
+        "1 | 5 | 3 | 5",
+        "2 | 4 | 3 | 6",
+        "2 | 5 | 4 | 5",
         "Sử dụng thuật toán BFS, đường đi từ đỉnh 2 đến đỉnh 6 là:"
       ],
       "options": [
@@ -777,8 +777,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5, 6}, Ke(2) = {4, 5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {2. 5}    Ke(6) = {1, 3, 5}",
+        "Ke(1) = {3, 5, 6}, Ke(2) = {4, 5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {2. 5} | Ke(6) = {1, 3, 5}",
         "Sử dụng thuật toán DFS, đường đi từ đỉnh 1 đến đỉnh 4 là:"
       ],
       "options": [
@@ -799,12 +799,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "0    0    1    0    1    0",
-        "1    0    0    0    1    0",
-        "1    0    0    0    0    1",
-        "0    0    0    1    0    0",
-        "1    0    0    0    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "1 | 0 | 0 | 0 | 1 | 0",
         "Sử dụng thuật toán BFS, đường đi từ đỉnh 3 đến đỉnh 4 là:"
       ],
       "options": [
@@ -825,12 +825,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    4    2",
-        "1    5    4    5",
-        "2    3    5    1",
-        "3    4    5    2",
-        "3    5    6    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 4 | 2",
+        "1 | 5 | 4 | 5",
+        "2 | 3 | 5 | 1",
+        "3 | 4 | 5 | 2",
+        "3 | 5 | 6 | 5",
         "Sử dụng thuật toán BFS, đường đi từ đỉnh 6 đến đỉnh 3 là:"
       ],
       "options": [
@@ -851,8 +851,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2, 4}",
-        "Ke(3) = {6}, Ke(4) = {1, 3, 6}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2, 4}",
+        "Ke(3) = {6}, Ke(4) = {1, 3, 6} | Ke(6) = {4}",
         "Sử dụng thuật toán DFS, đường đi từ đỉnh 5 đến đỉnh 6 là:"
       ],
       "options": [
@@ -873,12 +873,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    0    0    0    1",
-        "0    0    0    1    1    0",
-        "0    0    1    0    1    0",
-        "0    0    1    1    0    0",
-        "1    1    0    0    0    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 1 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "0 | 0 | 1 | 1 | 0 | 0",
+        "1 | 1 | 0 | 0 | 0 | 0",
         "Sử dụng thuật toán DFS xác định các thành phần liên thông của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -899,10 +899,10 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    3    6",
-        "1    6    4    6",
-        "3    4    2    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 3 | 6",
+        "1 | 6 | 4 | 6",
+        "3 | 4 | 2 | 5",
         "Sử dụng thuật toán BFS xác định các thành phần liên thông của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -923,8 +923,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {}, Ke(2) = {3, 4, 5}    Ke(5) = {2, 6}",
-        "Ke(3) = {2, 4, 6}, Ke(4) = {2, 3}    Ke(6) = {3, 5}",
+        "Ke(1) = {}, Ke(2) = {3, 4, 5} | Ke(5) = {2, 6}",
+        "Ke(3) = {2, 4, 6}, Ke(4) = {2, 3} | Ke(6) = {3, 5}",
         "Sử dụng thuật toán BFS xác định các thành phần liên thông của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -945,12 +945,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    1    1",
-        "1    0    1    1    0    0",
-        "0    1    0    1    0    0",
-        "0    1    1    0    0    0",
-        "1    0    0    0    0    1",
-        "1    0    0    0    1    0",
+        "0 | 1 | 0 | 0 | 1 | 1",
+        "1 | 0 | 1 | 1 | 0 | 0",
+        "0 | 1 | 0 | 1 | 0 | 0",
+        "0 | 1 | 1 | 0 | 0 | 0",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "1 | 0 | 0 | 0 | 1 | 0",
         "Sử dụng thuật toán BFS xác định các đỉnh trụ của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -971,10 +971,10 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    3    4",
-        "1    3    4    5",
-        "2    4    4    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 3 | 4",
+        "1 | 3 | 4 | 5",
+        "2 | 4 | 4 | 6",
         "Sử dụng thuật toán DFS xác định các đỉnh trụ của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -995,8 +995,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {2, 3}, Ke(2) = {1, 4}    Ke(5) = {4, 6}",
-        "Ke(3) = {1, 4}, Ke(4) = {2, 3, 5, 6}    Ke(6) = {4, 5}",
+        "Ke(1) = {2, 3}, Ke(2) = {1, 4} | Ke(5) = {4, 6}",
+        "Ke(3) = {1, 4}, Ke(4) = {2, 3, 5, 6} | Ke(6) = {4, 5}",
         "Sử dụng thuật toán DFS xác định các đỉnh trụ của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1017,12 +1017,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    1    0    0    0",
-        "1    0    0    0    0    0",
-        "1    0    0    1    0    0",
-        "0    0    1    0    1    1",
-        "0    0    0    1    0    1",
-        "0    0    0    1    1    0",
+        "0 | 1 | 1 | 0 | 0 | 0",
+        "1 | 0 | 0 | 0 | 0 | 0",
+        "1 | 0 | 0 | 1 | 0 | 0",
+        "0 | 0 | 1 | 0 | 1 | 1",
+        "0 | 0 | 0 | 1 | 0 | 1",
+        "0 | 0 | 0 | 1 | 1 | 0",
         "Sử dụng thuật toán DFS xác định các cạnh cầu của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1043,10 +1043,10 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    1    6",
-        "1    3    4    5",
-        "1    4    5    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 1 | 6",
+        "1 | 3 | 4 | 5",
+        "1 | 4 | 5 | 6",
         "Sử dụng thuật toán BFS xác định các cạnh cầu của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1067,8 +1067,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {2, 3}, Ke(2) = {1, 4}    Ke(5) = {4}",
-        "Ke(3) = {1, 4}, Ke(4) = {2, 3, 5, 6}    Ke(6) = {4}",
+        "Ke(1) = {2, 3}, Ke(2) = {1, 4} | Ke(5) = {4}",
+        "Ke(3) = {1, 4}, Ke(4) = {2, 3, 5, 6} | Ke(6) = {4}",
         "Sử dụng thuật toán BFS xác định các cạnh cầu của G. Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1089,12 +1089,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    1    0    0    0",
-        "0    0    0    0    0    1",
-        "0    0    0    1    0    0",
-        "0    0    0    0    1    0",
-        "1    1    1    1    0    0",
-        "0    0    1    0    1    0",
+        "0 | 1 | 1 | 0 | 0 | 0",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "0 | 0 | 0 | 0 | 1 | 0",
+        "1 | 1 | 1 | 1 | 0 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1115,12 +1115,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    3    1",
-        "1    5    4    6",
-        "1    6    5    1",
-        "2    4    5    4",
-        "2    5    6    2",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 3 | 1",
+        "1 | 5 | 4 | 6",
+        "1 | 6 | 5 | 1",
+        "2 | 4 | 5 | 4",
+        "2 | 5 | 6 | 2",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1141,8 +1141,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 6}, Ke(2) = {4, 5}    Ke(5) = {2, 4}",
-        "Ke(3) = {1, 6}, Ke(4) = {2, 5}    Ke(6) = {1, 3}",
+        "Ke(1) = {3, 6}, Ke(2) = {4, 5} | Ke(5) = {2, 4}",
+        "Ke(3) = {1, 6}, Ke(4) = {2, 5} | Ke(6) = {1, 3}",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1163,12 +1163,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    0    1    0    1    0",
-        "0    0    1    1    0    1",
-        "1    1    0    1    1    1",
-        "0    1    1    0    1    0",
-        "1    0    1    1    0    0",
-        "0    1    1    0    0    0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "0 | 0 | 1 | 1 | 0 | 1",
+        "1 | 1 | 0 | 1 | 1 | 1",
+        "0 | 1 | 1 | 0 | 1 | 0",
+        "1 | 0 | 1 | 1 | 0 | 0",
+        "0 | 1 | 1 | 0 | 0 | 0",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1189,12 +1189,12 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    2    6",
-        "1    5    3    4",
-        "1    6    4    5",
-        "2    4    4    6",
-        "2    5    5    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 2 | 6",
+        "1 | 5 | 3 | 4",
+        "1 | 6 | 4 | 5",
+        "2 | 4 | 4 | 6",
+        "2 | 5 | 5 | 6",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1215,8 +1215,8 @@ export default {
       "chapter": 2,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {2, 3}, Ke(2) = {1, 4}    Ke(5) = {3, 6}",
-        "Ke(3) = {1, 4, 5}, Ke(4) = {2, 3, 6}    Ke(6) = {4, 5}",
+        "Ke(1) = {2, 3}, Ke(2) = {1, 4} | Ke(5) = {3, 6}",
+        "Ke(3) = {1, 4, 5}, Ke(4) = {2, 3, 6} | Ke(6) = {4, 5}",
         "Chọn phương án đúng nhất trong các phương án:"
       ],
       "options": [
@@ -1237,12 +1237,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    1    0    0    0",
-        "1    0    0    1    0    0",
-        "1    0    0    1    0    0",
-        "0    1    1    0    1    1",
-        "0    0    0    1    0    1",
-        "0    0    0    1    1    0",
+        "0 | 1 | 1 | 0 | 0 | 0",
+        "1 | 0 | 0 | 1 | 0 | 0",
+        "1 | 0 | 0 | 1 | 0 | 0",
+        "0 | 1 | 1 | 0 | 1 | 1",
+        "0 | 0 | 0 | 1 | 0 | 1",
+        "0 | 0 | 0 | 1 | 1 | 0",
         "Hãy chọn phương án đúng nhất trong các phương án sau:"
       ],
       "options": [
@@ -1263,10 +1263,10 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    2    5",
-        "1    6    3    4",
-        "2    3    3    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 2 | 5",
+        "1 | 6 | 3 | 4",
+        "2 | 3 | 3 | 6",
         "Hãy chọn phương án đúng nhất trong các phương án sau:"
       ],
       "options": [
@@ -1287,8 +1287,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4. 5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {2, 5}    Ke(6) = {3, 5}",
+        "Ke(1) = {3, 5}, Ke(2) = {4. 5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {2, 5} | Ke(6) = {3, 5}",
         "Hãy chọn phương án đúng nhất trong các phương án sau:"
       ],
       "options": [
@@ -1309,12 +1309,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    0    0    1    0    0",
-        "0    0    1    0    1    0",
-        "1    0    0    0    0    0",
-        "1    0    0    0    0    0",
-        "0    1    0    0    0    1",
-        "0    1    0    0    0    0",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "1 | 0 | 0 | 0 | 0 | 0",
+        "1 | 0 | 0 | 0 | 0 | 0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "0 | 1 | 0 | 0 | 0 | 0",
         "Hãy chọn phương án đúng nhất trong các phương án sau:"
       ],
       "options": [
@@ -1335,8 +1335,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2}",
-        "Ke(3) = {6}, Ke(4) = {1, 5}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2}",
+        "Ke(3) = {6}, Ke(4) = {1, 5} | Ke(6) = {4}",
         "Hãy chọn phương án đúng nhất trong các phương án sau:"
       ],
       "options": [
@@ -1357,12 +1357,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    1    0    0    0",
-        "1    0    0    1    0    0",
-        "1    0    0    1    0    0",
-        "0    1    1    0    1    1",
-        "0    0    0    1    0    1",
-        "0    0    0    1    1    0",
+        "0 | 1 | 1 | 0 | 0 | 0",
+        "1 | 0 | 0 | 1 | 0 | 0",
+        "1 | 0 | 0 | 1 | 0 | 0",
+        "0 | 1 | 1 | 0 | 1 | 1",
+        "0 | 0 | 0 | 1 | 0 | 1",
+        "0 | 0 | 0 | 1 | 1 | 0",
         "Sử dụng thuật toán tìm chu trình Euler E (nếu có) của G bắt đầu tại đỉnh s = 1. Các đỉnh xuất hiện trong E theo thứ tự khi thực hiện thuật toán là:"
       ],
       "options": [
@@ -1383,10 +1383,10 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    2    5",
-        "1    6    3    4",
-        "2    3    3    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 2 | 5",
+        "1 | 6 | 3 | 4",
+        "2 | 3 | 3 | 6",
         "Sử dụng thuật toán tìm đường đi Euler E (nếu có) của G bắt đầu tại đỉnh bậc lẻ với số thứ tự nhỏ nhất. Các đỉnh xuất hiện trong E theo thứ tự thực hiện thuật toán là:"
       ],
       "options": [
@@ -1407,8 +1407,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5, 6}, Ke(2) = {4, 5}    Ke(5) = {1, 2, 4, 6}",
-        "Ke(3) = {1, 6}, Ke(4) = {2, 5}    Ke(6) = {1, 3, 5}",
+        "Ke(1) = {3, 5, 6}, Ke(2) = {4, 5} | Ke(5) = {1, 2, 4, 6}",
+        "Ke(3) = {1, 6}, Ke(4) = {2, 5} | Ke(6) = {1, 3, 5}",
         "Sử dụng thuật toán tìm đường đi Euler E (nếu có) của G bắt đầu tại đỉnh bậc lẻ với số thứ tự nhỏ nhất. Các đỉnh xuất hiện trong E theo thứ tự thực hiện thuật toán là:"
       ],
       "options": [
@@ -1429,12 +1429,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    1    0    0    1",
-        "0    0    0    1    0    0",
-        "0    0    0    0    1    0",
-        "0    0    0    0    0    1",
-        "1    1    0    0    0    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 1 | 0 | 0 | 1",
+        "0 | 0 | 0 | 1 | 0 | 0",
+        "0 | 0 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "1 | 1 | 0 | 0 | 0 | 0",
         "Sử dụng thuật toán tìm đường đi Euler E (nếu có) của G. Các đỉnh xuất hiện trong E theo thứ tự thực hiện thuật toán là:"
       ],
       "options": [
@@ -1455,11 +1455,11 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    5    4    6",
-        "2    3    5    4",
-        "3    1    6    2",
-        "3    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 5 | 4 | 6",
+        "2 | 3 | 5 | 4",
+        "3 | 1 | 6 | 2",
+        "3 | 5 | 6 | 3",
         "Sử dụng thuật toán tìm đường đi Euler E (nếu có) của G. Các đỉnh xuất hiện trong E theo thứ tự thực hiện thuật toán là:"
       ],
       "options": [
@@ -1480,8 +1480,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2}",
-        "Ke(3) = {6}, Ke(4) = {1, 5}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2}",
+        "Ke(3) = {6}, Ke(4) = {1, 5} | Ke(6) = {4}",
         "Sử dụng thuật toán tìm đường đi Euler E (nếu có) của G. Các đỉnh xuất hiện trong E theo thứ tự thực hiện thuật toán là:"
       ],
       "options": [
@@ -1502,12 +1502,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    1",
-        "1    0    1    0    1    0",
-        "0    1    0    0    1    0",
-        "0    0    0    0    1    1",
-        "0    1    1    1    0    1",
-        "1    0    0    1    1    0",
+        "0 | 1 | 0 | 0 | 0 | 1",
+        "1 | 0 | 1 | 0 | 1 | 0",
+        "0 | 1 | 0 | 0 | 1 | 0",
+        "0 | 0 | 0 | 0 | 1 | 1",
+        "0 | 1 | 1 | 1 | 0 | 1",
+        "1 | 0 | 0 | 1 | 1 | 0",
         "Sử dụng thuật toán liệt kê tất cả các chu trình Hamilton H của G bắt đầu tại đỉnh s = 1. Các đỉnh xuất hiện theo thứ tự khi thực hiện thuật toán trong H đầu tiên được liệt kê là:"
       ],
       "options": [
@@ -1528,8 +1528,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {2, 3}, Ke(2) = {1, 4, 6}    Ke(5) = {4, 6}",
-        "Ke(3) = {1, 4, 6}, Ke(4) = {2. 3}    Ke(6) = {2, 3, 5}",
+        "Ke(1) = {2, 3}, Ke(2) = {1, 4, 6} | Ke(5) = {4, 6}",
+        "Ke(3) = {1, 4, 6}, Ke(4) = {2. 3} | Ke(6) = {2, 3, 5}",
         "Sử dụng thuật toán liệt kê tất cả các chu trình Hamilton H của G bắt đàu tại đỉnh s = 5. Các đỉnh xuất hiện theo thứ tự khi thực hiện thuật toán trong H đầu tiên được liệt kê là:"
       ],
       "options": [
@@ -1550,12 +1550,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    1    0    0    0    0",
-        "0    0    1    1    0    0",
-        "1    0    0    0    0    0",
-        "0    0    0    0    0    1",
-        "0    0    1    0    0    0",
-        "0    0    1    0    1    0",
+        "0 | 1 | 0 | 0 | 0 | 0",
+        "0 | 0 | 1 | 1 | 0 | 0",
+        "1 | 0 | 0 | 0 | 0 | 0",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 1 | 0 | 0 | 0",
+        "0 | 0 | 1 | 0 | 1 | 0",
         "Sử dụng thuật toán liệt kê tất cả các chu trình Hamilton của G bắt đàu tại đỉnh s = 2. Hãy chọn phương án đúng trong các phương án sau::"
       ],
       "options": [
@@ -1575,12 +1575,12 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    4    4    2",
-        "1    5    4    5",
-        "2    3    5    1",
-        "3    5    5    2",
-        "3    6    6    5",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 4 | 4 | 2",
+        "1 | 5 | 4 | 5",
+        "2 | 3 | 5 | 1",
+        "3 | 5 | 5 | 2",
+        "3 | 6 | 6 | 5",
         "Sử dụng thuật toán liệt kê tất cả các chu trình Hamilton H của G bắt đầu tại đỉnh s = 3. Các đỉnh xuất hiện theo thứ tự khi thực hiện thuật toán trong H đầu tiên được liệt kê là:"
       ],
       "options": [
@@ -1601,8 +1601,8 @@ export default {
       "chapter": 3,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {3, 5}, Ke(2) = {4}    Ke(5) = {2, 4}",
-        "Ke(3) = {6}, Ke(4) = {1, 3, 6}    Ke(6) = {4}",
+        "Ke(1) = {3, 5}, Ke(2) = {4} | Ke(5) = {2, 4}",
+        "Ke(3) = {6}, Ke(4) = {1, 3, 6} | Ke(6) = {4}",
         "Sử dụng thuật toán liệt kê tất cả các chu trình Hamilton của G bắt đàu tại đỉnh s = 6. Hãy chọn phương án đúng trong các phương án sau::"
       ],
       "options": [
@@ -1622,12 +1622,12 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    0    0    0    0    1",
-        "0    0    0    0    1    1",
-        "0    0    0    0    0    1",
-        "0    0    0    0    1    0",
-        "0    1    0    1    0    0",
-        "1    1    1    0    0    0",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 0 | 1 | 1",
+        "0 | 0 | 0 | 0 | 0 | 1",
+        "0 | 0 | 0 | 0 | 1 | 0",
+        "0 | 1 | 0 | 1 | 0 | 0",
+        "1 | 1 | 1 | 0 | 0 | 0",
         "Chọn phương án đúng nhất trong các phương án dưới đây:"
       ],
       "options": [
@@ -1648,10 +1648,10 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 6 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    4    5",
-        "1    3    4    6",
-        "2    6    5    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 4 | 5",
+        "1 | 3 | 4 | 6",
+        "2 | 6 | 5 | 6",
         "Chọn phương án đúng nhất trong các phương án dưới đây:"
       ],
       "options": [
@@ -1672,8 +1672,8 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {5,}, Ke(2) = {3, 4, 6}    Ke(5) = {1, 6}",
-        "Ke(3) = {2, 4}, Ke(4) = {2, 3}    Ke(6) = {2, 5}",
+        "Ke(1) = {5,}, Ke(2) = {3, 4, 6} | Ke(5) = {1, 6}",
+        "Ke(3) = {2, 4}, Ke(4) = {2, 3} | Ke(6) = {2, 5}",
         "Chọn phương án đúng nhất trong các phương án dưới đây:"
       ],
       "options": [
@@ -1694,12 +1694,12 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận kề:",
-        "0    0    1    0    1    0",
-        "0    0    1    0    0    1",
-        "1    1    0    1    0    0",
-        "0    0    1    0    0    1",
-        "1    0    0    0    0    1",
-        "0    1    0    1    1    0",
+        "0 | 0 | 1 | 0 | 1 | 0",
+        "0 | 0 | 1 | 0 | 0 | 1",
+        "1 | 1 | 0 | 1 | 0 | 0",
+        "0 | 0 | 1 | 0 | 0 | 1",
+        "1 | 0 | 0 | 0 | 0 | 1",
+        "0 | 1 | 0 | 1 | 1 | 0",
         "Sử dụng thuật toán BFS tìm cây khung T của G bắt đầu tại đỉnh s = 5. Các cạnh của cây khung T theo thứ tự tìm kiếm của BFS là:"
       ],
       "options": [
@@ -1720,11 +1720,11 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh:",
-        "Đỉnh đầu    Đỉnh cuối    Đỉnh đầu    Đỉnh cuối",
-        "1    2    3    4",
-        "1    4    3    6",
-        "1    6    4    5",
-        "2    5    4    6",
+        "Đỉnh đầu | Đỉnh cuối | Đỉnh đầu | Đỉnh cuối",
+        "1 | 2 | 3 | 4",
+        "1 | 4 | 3 | 6",
+        "1 | 6 | 4 | 5",
+        "2 | 5 | 4 | 6",
         "Sử dụng thuật toán DFS tìm cây khung T của G bắt đầu tại đỉnh s = 1. Các cạnh của cây khung T theo thứ tự tìm kiếm của DFS là:"
       ],
       "options": [
@@ -1745,8 +1745,8 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng danh sách kề:",
-        "Ke(1) = {5, 6}, Ke(2) = {3, 4}    Ke(5) = {1, 6}",
-        "Ke(3) = {2, 4}, Ke(4) = {2, 3}    Ke(6) = {1, 5}",
+        "Ke(1) = {5, 6}, Ke(2) = {3, 4} | Ke(5) = {1, 6}",
+        "Ke(3) = {2, 4}, Ke(4) = {2, 3} | Ke(6) = {1, 5}",
         "Sử dụng thuật toán DFS tìm cây khung T của G bắt đầu tại đỉnh s = 3. Các cạnh của cây khung T theo thứ tự tìm kiếm của DFS là:"
       ],
       "options": [
@@ -1767,12 +1767,12 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    1                9",
-        "1    0                1",
-        "        0    6    1    ",
-        "        6    0    7    ",
-        "        1    7    0    2",
-        "9    1            2    0",
+        "0 | 1 | ∅ | ∅ | ∅ | 9",
+        "1 | 0 | ∅ | ∅ | ∅ | 1",
+        "∅ | ∅ | 0 | 6 | 1 | ∅",
+        "∅ | ∅ | 6 | 0 | 7 | ∅",
+        "∅ | ∅ | 1 | 7 | 0 | 2",
+        "9 | 1 | ∅ | ∅ | 2 | 0",
         "Sử dụng thuật toán Kruskal tìm cây khung nhỏ nhất T của G. Các cạnh của cây khung nhỏ nhất T theo thứ tự tìm kiếm của thuật toán và WT là:"
       ],
       "options": [
@@ -1793,11 +1793,11 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    3    4    7",
-        "1    6    2    3    5    6",
-        "2    3    6    3    6    1",
-        "2    4    8    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 3 | 4 | 7",
+        "1 | 6 | 2 | 3 | 5 | 6",
+        "2 | 3 | 6 | 3 | 6 | 1",
+        "2 | 4 | 8 | 5 | 6 | 3",
         "Sử dụng thuật toán Kruskal tìm cây khung nhỏ nhất T của G. Các cạnh của cây khung nhỏ nhất T theo thứ tự tìm kiếm của thuật toán và WT là:"
       ],
       "options": [
@@ -1818,12 +1818,12 @@ export default {
       "chapter": 4,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G dưới dạng ma trận trọng số:",
-        "0    2    3    ∞    ∞    6",
-        "2    0    ∞    ∞    ∞    7",
-        "3    ∞    0    ∞    4    4",
-        "∞    ∞    ∞    0    2    2",
-        "∞    ∞    4    2    0    ∞",
-        "6    7    4    2    ∞    0",
+        "0 | 2 | 3 | ∞ | ∞ | 6",
+        "2 | 0 | ∞ | ∞ | ∞ | 7",
+        "3 | ∞ | 0 | ∞ | 4 | 4",
+        "∞ | ∞ | ∞ | 0 | 2 | 2",
+        "∞ | ∞ | 4 | 2 | 0 | ∞",
+        "6 | 7 | 4 | 2 | ∞ | 0",
         "Sử dụng thuật toán Prim với hiệu chỉnh phù hợp, tìm cây khung T của G có tổng trọng số WT lớn nhất bắt đầu tại đỉnh s = 4. Các cạnh của cây khung lớn nhất T theo thứ tự tìm kiếm của thuật toán với WT là:"
       ],
       "options": [
@@ -1844,12 +1844,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    1        2        9",
-        "1    0        3        1",
-        "        0    2    1    ",
-        "2    3    2    0    7    ",
-        "        1    7    0    8",
-        "9    1            8    0",
+        "0 | 1 | ∅ | 2 | ∅ | 9",
+        "1 | 0 | ∅ | 3 | ∅ | 1",
+        "∅ | ∅ | 0 | 2 | 1 | ∅",
+        "2 | 3 | 2 | 0 | 7 | ∅",
+        "∅ | ∅ | 1 | 7 | 0 | 8",
+        "9 | 1 | ∅ | ∅ | 8 | 0",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 6 đến đỉnh t = 5 của G. Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -1870,12 +1870,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị vô hướng G gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    1                13",
-        "1    0            11    2",
-        "        0    6    1    ",
-        "        6    0    7    ",
-        "    11    1    7    0    2",
-        "13    2            2    0",
+        "0 | 1 | ∅ | ∅ | ∅ | 13",
+        "1 | 0 | ∅ | ∅ | 11 | 2",
+        "∅ | ∅ | 0 | 6 | 1 | ∅",
+        "∅ | ∅ | 6 | 0 | 7 | ∅",
+        "∅ | 11 | 1 | 7 | 0 | 2",
+        "13 | 2 | ∅ | ∅ | 2 | 0",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 2 đến các đỉnh còn lại của G. Đỉnh t có đường đi ngắn nhất từ s đến t có giá trị lớn nhất là:"
       ],
       "options": [
@@ -1896,11 +1896,11 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    10    3    4    7",
-        "1    6    12    3    5    6",
-        "2    3    6    3    6    1",
-        "2    4    1    5    6    3",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 10 | 3 | 4 | 7",
+        "1 | 6 | 12 | 3 | 5 | 6",
+        "2 | 3 | 6 | 3 | 6 | 1",
+        "2 | 4 | 1 | 5 | 6 | 3",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 5 đến đỉnh t = 4 của G. Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -1921,11 +1921,11 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị vô hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    14    3    4    6",
-        "1    6    4    3    5    6",
-        "2    3    6    3    6    2",
-        "2    4    8    5    6    16",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 14 | 3 | 4 | 6",
+        "1 | 6 | 4 | 3 | 5 | 6",
+        "2 | 3 | 6 | 3 | 6 | 2",
+        "2 | 4 | 8 | 5 | 6 | 16",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 1 đến các đỉnh còn lại của G. Đỉnh t có đường đi ngắn nhất từ s đến t có giá trị lớn nhất là:"
       ],
       "options": [
@@ -1946,12 +1946,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    1        20        19",
-        "1    0        3        18",
-        "        0    20    1    ",
-        "2    3    2    0    7    ",
-        "        1    7    0    2",
-        "9    1            8    0",
+        "0 | 1 | ∅ | 20 | ∅ | 19",
+        "1 | 0 | ∅ | 3 | ∅ | 18",
+        "∅ | ∅ | 0 | 20 | 1 | ∅",
+        "2 | 3 | 2 | 0 | 7 | ∅",
+        "∅ | ∅ | 1 | 7 | 0 | 2",
+        "9 | 1 | ∅ | ∅ | 8 | 0",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 1 đến đỉnh t = 6 của G. Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -1972,12 +1972,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị có hướng G gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    9        2        13",
-        "1    0            11    20",
-        "9    9    0    9    1    9",
-        "        6    0    7    ",
-        "    11    9    7    0    2",
-        "13    2            20    0",
+        "0 | 9 | ∅ | 2 | ∅ | 13",
+        "1 | 0 | ∅ | ∅ | 11 | 20",
+        "9 | 9 | 0 | 9 | 1 | 9",
+        "∅ | ∅ | 6 | 0 | 7 | ∅",
+        "∅ | 11 | 9 | 7 | 0 | 2",
+        "13 | 2 | ∅ | ∅ | 20 | 0",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 3 đến các đỉnh còn lại của G. Đỉnh t có đường đi ngắn nhất từ s đến t có giá trị lớn nhất là:"
       ],
       "options": [
@@ -1998,12 +1998,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    1    4    6    2",
-        "1    6    12    5    1    6",
-        "2    3    4    6    1    1",
-        "2    4    1    6    2    3",
-        "3    5    1    6    5    2",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 1 | 4 | 6 | 2",
+        "1 | 6 | 12 | 5 | 1 | 6",
+        "2 | 3 | 4 | 6 | 1 | 1",
+        "2 | 4 | 1 | 6 | 2 | 3",
+        "3 | 5 | 1 | 6 | 5 | 2",
         "Sử dụng thuật toán Dijkstra tìm đường đi ngắn nhất từ đỉnh s = 2 đến đỉnh t = 5 của G. Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -2024,12 +2024,12 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G gồm 6 đỉnh và 10 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    3    4    3    4    9",
-        "1    6    4    4    2    2",
-        "2    3    6    5    1    13",
-        "2    4    6    5    6    1",
-        "3    2    2    6    1    2",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 3 | 4 | 3 | 4 | 9",
+        "1 | 6 | 4 | 4 | 2 | 2",
+        "2 | 3 | 6 | 5 | 1 | 13",
+        "2 | 4 | 6 | 5 | 6 | 1",
+        "3 | 2 | 2 | 6 | 1 | 2",
         "Sử dụng thuật toán Bellman-Ford tìm đường đi ngắn nhất từ đỉnh s = 5 đến các đỉnh còn lại của G. Đỉnh t có đường đi ngắn nhất từ s đến t có giá trị lớn nhất là:"
       ],
       "options": [
@@ -2050,11 +2050,11 @@ export default {
       "chapter": 5,
       "lines": [
         "Cho đơn đồ thị có hướng có trọng số G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    3    4    3    1    9",
-        "1    5    4    4    2    -2",
-        "2    3    -2    5    6    1",
-        "2    4    6    6    5    1",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 3 | 4 | 3 | 1 | 9",
+        "1 | 5 | 4 | 4 | 2 | -2",
+        "2 | 3 | -2 | 5 | 6 | 1",
+        "2 | 4 | 6 | 6 | 5 | 1",
         "Sử dụng thuật toán Bellman-Ford tìm đường đi ngắn nhất từ đỉnh s = 4 đến các đỉnh còn lại của G. Đỉnh t có đường đi ngắn nhất từ s đến t có giá trị lớn nhất là:"
       ],
       "options": [
@@ -2075,12 +2075,12 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G = (V,E) gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    7    3    0    0    0",
-        "0    0    0    5    3    0",
-        "0    0    0    3    5    0",
-        "0    0    0    0    0    8",
-        "0    0    0    0    0    9",
-        "0    0    0    0    0    0",
+        "0 | 7 | 3 | 0 | 0 | 0",
+        "0 | 0 | 0 | 5 | 3 | 0",
+        "0 | 0 | 0 | 3 | 5 | 0",
+        "0 | 0 | 0 | 0 | 0 | 8",
+        "0 | 0 | 0 | 0 | 0 | 9",
+        "0 | 0 | 0 | 0 | 0 | 0",
         "Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -2101,11 +2101,11 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    4    5    3    1    18",
-        "1    5    15    3    2    5",
-        "2    4    18    4    6    20",
-        "2    5    5    5    6    5",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 4 | 5 | 3 | 1 | 18",
+        "1 | 5 | 15 | 3 | 2 | 5",
+        "2 | 4 | 18 | 4 | 6 | 20",
+        "2 | 5 | 5 | 5 | 6 | 5",
         "Chọn phương án đúng trong các phương án dưới đây:"
       ],
       "options": [
@@ -2126,12 +2126,12 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G = (V,E) gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    0    0    0    7    10",
-        "0    0    9    0    0    0",
-        "0    0    0    0    0    0",
-        "0    0    6    0    0    0",
-        "0    5    0    2    0    0",
-        "0    3    0    7    0    0",
+        "0 | 0 | 0 | 0 | 7 | 10",
+        "0 | 0 | 9 | 0 | 0 | 0",
+        "0 | 0 | 0 | 0 | 0 | 0",
+        "0 | 0 | 6 | 0 | 0 | 0",
+        "0 | 5 | 0 | 2 | 0 | 0",
+        "0 | 3 | 0 | 7 | 0 | 0",
         "Cho f là luồng 0 trong mạng G. Xét đường tăng luồng P trên Gf tìm được khi thực hiện Bfs(1) và giá trị tăng luồng d. Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
@@ -2152,12 +2152,12 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G = (V,E) gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    0    0    0    8    9",
-        "9    0    10    0    0    0",
-        "0    0    0    0    6    7",
-        "0    0    0    0    0    0",
-        "0    0    0    11    0    0",
-        "0    0    0    12    0    0",
+        "0 | 0 | 0 | 0 | 8 | 9",
+        "9 | 0 | 10 | 0 | 0 | 0",
+        "0 | 0 | 0 | 0 | 6 | 7",
+        "0 | 0 | 0 | 0 | 0 | 0",
+        "0 | 0 | 0 | 11 | 0 | 0",
+        "0 | 0 | 0 | 12 | 0 | 0",
         "Cho luồng f trong mạng G với các giá trị khác 0: f(1,5) = 6, f(2,1) = 6, f(5,4) = 6. Xét đường tăng luồng P trên Gf tìm được khi thực hiện Bfs(2) và giá trị tăng luồng d. Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
@@ -2177,11 +2177,11 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "2    5    7    4    5    4",
-        "2    6    5    4    6    6",
-        "3    2    8    5    1    9",
-        "3    4    8    6    1    7",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "2 | 5 | 7 | 4 | 5 | 4",
+        "2 | 6 | 5 | 4 | 6 | 6",
+        "3 | 2 | 8 | 5 | 1 | 9",
+        "3 | 4 | 8 | 6 | 1 | 7",
         "Cho luồng f trong mạng G với các giá trị khác 0: f(2,5) = 7, f(3,2) = 7, f(5,1) = 7. Xét đường tăng luồng P trên Gf tìm được khi thực hiện Bfs(3) và giá trị tăng luồng d. Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
@@ -2201,12 +2201,12 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G = (V,E) gồm 6 đỉnh dưới dạng ma trận trọng số:",
-        "0    6    7    0    0    0",
-        "0    0    0    12    13    0",
-        "0    0    0    4    5    0",
-        "0    0    0    0    0    8",
-        "0    0    0    0    0    9",
-        "0    0    0    0    0    0",
+        "0 | 6 | 7 | 0 | 0 | 0",
+        "0 | 0 | 0 | 12 | 13 | 0",
+        "0 | 0 | 0 | 4 | 5 | 0",
+        "0 | 0 | 0 | 0 | 0 | 8",
+        "0 | 0 | 0 | 0 | 0 | 9",
+        "0 | 0 | 0 | 0 | 0 | 0",
         "Cho luồng f trong mạng G với các giá trị khác 0: f(1,2) = 6, f(1,3) = 7, f(2,4) = 3, f(2,5) = 3, f(3,4) = 3., f(3,5) = 4, f(4,6) = 6, f(5,6) =7.  Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
@@ -2226,11 +2226,11 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    5    7    3    5    2",
-        "1    6    1    3    6    2",
-        "2    1    9    5    4    11",
-        "2    3    10    6    4    12",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 5 | 7 | 3 | 5 | 2",
+        "1 | 6 | 1 | 3 | 6 | 2",
+        "2 | 1 | 9 | 5 | 4 | 11",
+        "2 | 3 | 10 | 6 | 4 | 12",
         "Cho luồng f trong mạng G với các giá trị khác 0: f(1,5) = 7, f(1,6) = 1, f(2,1) = 8, f(2,3) = 4, f(3,5) = 2., f(3,6) = 2, f(5,4) = 10, f(6,4) = 7.  Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
@@ -2251,11 +2251,11 @@ export default {
       "chapter": 6,
       "lines": [
         "Cho mạng G gồm 6 đỉnh và 8 cạnh dưới dạng danh sách cạnh với trọng số:",
-        "Đỉnh đầu    Đỉnh cuối    Trọng số    Đỉnh đầu    Đỉnh cuối    Trọng số",
-        "1    2    7    3    4    3",
-        "1    3    6    3    5    5",
-        "2    4    2    4    6    6",
-        "2    5    4    5    6    6",
+        "Đỉnh đầu | Đỉnh cuối | Trọng số | Đỉnh đầu | Đỉnh cuối | Trọng số",
+        "1 | 2 | 7 | 3 | 4 | 3",
+        "1 | 3 | 6 | 3 | 5 | 5",
+        "2 | 4 | 2 | 4 | 6 | 6",
+        "2 | 5 | 4 | 5 | 6 | 6",
         "Xét hàm f  trong mạng G với các giá trị khác 0: f(1,2) = 5, f(1,3) = 5, f(2,4) = 2,  f(2,5) = 3, f(3,4) = 3, f(3,5) = 2, f(4,6) = 5, f(5,6) = 5. Chọn phương án đúng trong các phương án sau:"
       ],
       "options": [
